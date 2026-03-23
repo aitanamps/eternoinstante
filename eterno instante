@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Eterno Instante</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">Eterno Instante</div>
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Portafolio</a>
+    <a href="#">Servicios</a>
+    <a href="#">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay">
+    <h1>Eterno Instante</h1>
+    <p>El amor es tal como es.</p>
+  </div>
+</section>
+
+<section class="manifiesto">
+  <p>
+    Observamos. Sentimos. Guardamos.<br>
+    Dejamos que suceda.<br><br>
+    Porque la historia ya está ahí.
+  </p>
+</section>
+
+<section class="servicios">
+  <div>
+    <h3>Fotografía</h3>
+    <p>Cobertura completa y preboda</p>
+  </div>
+  <div>
+    <h3>Video</h3>
+    <p>Video de boda y documental</p>
+  </div>
+  <div>
+    <h3>Álbum</h3>
+    <p>Memoria impresa</p>
+  </div>
+</section>
+
+<section class="cta">
+  <p>Cuéntanos su historia</p>
+  <a href="#">Contacto</a>
+</section>
+
+<footer>
+  <p>CDMX — Eterno Instante</p>
+</footer>
+
+</body>
+</html>
